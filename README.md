@@ -17,11 +17,8 @@ Frontend móvil desarrollado en **Flutter** + Backend REST API con **Spring Boot
 
 <div align="center">
   <img src="docs/splash.png" width="220" alt="Pantalla de inicio">
-  &nbsp;&nbsp;
   <img src="docs/inicio.png" width="220" alt="Pantalla de inicio">
-  &nbsp;&nbsp;
   <img src="docs/login.png" width="220" alt="Añadir gasto">
-  &nbsp;&nbsp;
   <img src="docs/gasto.png" width="220" alt="Detalle de grupo">
 </div>
 
