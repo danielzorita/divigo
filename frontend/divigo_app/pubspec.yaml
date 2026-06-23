@@ -1,0 +1,46 @@
+name: divigo_app
+description: "DiviGo - App para dividir gastos compartidos"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # HTTP
+  http: ^1.2.0
+
+  # Local Storage
+  shared_preferences: ^2.3.0
+
+  # Contacts
+  flutter_contacts: ^2.1.0
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Fonts & i18n
+  google_fonts: ^6.2.0
+  intl: ^0.19.0
+
+  # Charts
+  fl_chart: ^0.69.0
+  image_picker: ^1.2.2
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/

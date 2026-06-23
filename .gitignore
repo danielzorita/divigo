@@ -1,0 +1,73 @@
+# ==========================================
+# Sistema Operativo y Archivos de Sistema
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+logs/
+uploads/
+
+# ==========================================
+# Entornos de Desarrollo (IDEs)
+# ==========================================
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+.factorypath
+.metadata
+
+# ==========================================
+# BACKEND: Java / Spring Boot / Maven
+# ==========================================
+# Compilados y empaquetados
+backend/divigo-backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Ocultar propiedades con secretos (¡Muy importante!)
+# Ya tienes application-example.properties, así que ignoramos los reales.
+application.properties
+application-*.properties
+!application-example.properties
+
+# ==========================================
+# FRONTEND: Flutter / Dart
+# ==========================================
+# Directorios y archivos generados por Flutter/Dart
+frontend/divigo_app/.dart_tool/
+frontend/divigo_app/.packages
+frontend/divigo_app/.flutter-plugins
+frontend/divigo_app/.flutter-plugins-dependencies
+frontend/divigo_app/.pub-cache/
+frontend/divigo_app/build/
+
+# Archivos de configuración locales de Android
+frontend/divigo_app/android/local.properties
+frontend/divigo_app/android/key.properties
+frontend/divigo_app/android/.gradle/
+frontend/divigo_app/android/app/src/debug/AndroidManifest.xml
+frontend/divigo_app/android/app/src/profile/AndroidManifest.xml
+
+# Archivos generados de iOS / macOS
+frontend/divigo_app/ios/.symlinks/
+frontend/divigo_app/ios/Pods/
+frontend/divigo_app/ios/.generated/
+frontend/divigo_app/macos/Flutter/ephemeral/
+frontend/divigo_app/macos/Pods/
+
+# Excepciones de Flutter
+# (Es una buena práctica versionar el pubspec.lock en aplicaciones, así que NO lo ignoramos)
+!frontend/divigo_app/pubspec.lock
